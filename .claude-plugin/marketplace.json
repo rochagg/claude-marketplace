@@ -136,6 +136,11 @@
       "skills": [
         "./playwright-cli"
       ]
+    },
+    {
+      "name": "video-motion",
+      "source": "./plugins/video-motion",
+      "description": "Vídeos em motion design profissionais para anúncios e redes de qualquer negócio: briefing aprofundado, roteiro, identidade da marca, voz e trilha, HyperFrames/Remotion, mixagem, revisão e exportação."
     }
   ]
 }
