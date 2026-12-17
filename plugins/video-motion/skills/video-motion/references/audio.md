@@ -41,11 +41,14 @@ Dicas:
 
 ## 4. Efeitos sonoros (em toda ação visível)
 
+**O guia completo está em `efeitos-sonoros.md`:** paleta por nicho, 3 a 5 variantes por ação com rodízio, níveis micro, médio e macro, alinhamento pelo pico e o script `sfx_kit.py`. O resumo abaixo é só o vocabulário básico.
+
+
 whoosh (transição, whip), impacto/boom (carimbo, logo, virada), pop/clique (cartão, toque, confirmação), tique (contador, relógio), scan eletrônico (varredura), notificação (celular), caixa registradora/moeda (preço, dinheiro), riser (antes da virada). Fontes: Mixkit, Pixabay, Freesound (só CC0 ou CC BY com crédito). Volume dos efeitos 6 a 10 dB abaixo da voz.
 
 ## 5. Mixagem e master
 
 - **Voz:** passa-alta 80 Hz, redução de ruído leve, presença em 2,8 a 3,2 kHz, compressão 2,5:1 a 4:1, de-esser leve.
-- **Ducking:** música 8 a 12 dB abaixo quando há voz, com ataque rápido e retorno lento (`scripts/mixar.py`).
+- **Ducking:** música 8 a 12 dB abaixo quando há voz, com ataque rápido e retorno lento (`scripts/mixar.py`). Em VSL de página guiada pela voz (tipografia cinética), deixe a trilha 16 a 20 dB abaixo.
 - **Master:** -14 LUFS integrado, pico máximo -1 dBTP, AAC 192 kbps 48 kHz (`scripts/master_voz.py` para ganho por trecho com e sem voz, depois `scripts/exportar_redes.sh`).
 - **Conferir ouvindo** no fone e no alto-falante do celular: a voz precisa ser entendida no alto-falante do celular com a música por baixo.

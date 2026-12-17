@@ -15,6 +15,7 @@
 - [ ] Nenhum texto em cima do mockup ou da tela do produto; nada cortado na borda.
 - [ ] Legenda sincronizada com a voz (no máximo 2 quadros de diferença).
 - [ ] Toda mudança visual tem som; nenhum som sem motivo.
+- [ ] Efeitos variados: de 3 a 5 variantes por tipo de ação, nenhum arquivo acima de 25% dos eventos, nenhuma repetição seguida, sons que combinam com o nicho e com a trilha (`efeitos-sonoros.md`, seção 7).
 - [ ] Voz entendível no alto-falante do celular; sem estouro (pico ≤ -1 dBTP).
 - [ ] Cores, fontes e logo exatamente da marca. Preço, nome do produto e CTA corretos.
 - [ ] Nenhum dado sensível (cliente, telefone, QR, PIX, e-mail) visível.

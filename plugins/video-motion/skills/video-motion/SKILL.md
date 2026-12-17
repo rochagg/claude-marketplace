@@ -15,9 +15,11 @@ Leia conforme a etapa:
 |---|---|
 | Perguntas do briefing (obrigatório) | `references/briefing.md` |
 | Roteiro, ganchos e formatos que convertem | `references/roteiro.md` |
+| VSL de página em tipografia cinética (texto = voz, palavra por palavra) | `references/vsl-tipografia-cinetica.md` |
 | Identidade visual, layout, zonas seguras, legendas | `references/direcao-de-arte.md` |
 | Motion: ritmo, easing, transições, efeitos | `references/motion.md` |
-| Voz, trilha, efeitos sonoros e mixagem | `references/audio.md` |
+| Voz, trilha e mixagem | `references/audio.md` |
+| Efeitos sonoros variados, por ação e por nicho (paleta sonora) | `references/efeitos-sonoros.md` |
 | Montagem em HyperFrames ou Remotion | `references/motores.md` |
 | Revisão, políticas de anúncio e exportação | `references/revisao-e-entrega.md` |
 | Outras skills que esta skill usa | `references/skills-integradas.md` |
@@ -30,10 +32,11 @@ Leia conforme a etapa:
 4. **Nada vazio.** Toda imagem de apoio é real e licenciada (`imagens-gratis` ou material do cliente). Registre a fonte e a licença.
 5. **Roteiro aprovado antes de animar**, a não ser que o usuário peça "faz tudo direto". Mostre a tabela Tempo | Visual | Narração | Texto na tela | Som.
 6. **Prova e promessa sustentáveis.** Número, prazo, depoimento e "resultado" só com fonte do cliente. Sem afirmações que o Meta reprova (seção de políticas em `revisao-e-entrega.md`).
-7. **Revise vendo.** Antes de entregar, gere snapshots e contact sheet, assista ao vídeo inteiro e corrija: texto cortado, texto sobre mockup, zona segura, sincronia com a voz, áudio estourado.
-8. **Salve no projeto do cliente**: `<projeto>/criativos/<AAAA-MM-DD>-video-<tema>/` com a fonte do vídeo, `roteiro.md`, áudio, `creditos.txt` e `exports/`. Nunca solto na Área de Trabalho nem só no scratchpad.
-9. **Chaves e senhas** (ElevenLabs, Pexels etc.) vêm de arquivo local (`~/.config/...` ou `.env`). Nunca imprima, nunca coloque no código versionado.
-10. **Explique como para leigo.** O usuário pode não ser programador: diga o que fez e o que precisa dele em linguagem simples, com analogias do dia a dia.
+7. **Som variado e do nicho.** Cada tipo de ação (clique, cartão, transição, sucesso, logo) tem de 3 a 5 variantes em rodízio, todas escolhidas pelo mundo sonoro do nicho. Nenhum arquivo de efeito passa de 25% dos eventos (`references/efeitos-sonoros.md`).
+8. **Revise vendo.** Antes de entregar, gere snapshots e contact sheet, assista ao vídeo inteiro e corrija: texto cortado, texto sobre mockup, zona segura, sincronia com a voz, áudio estourado.
+9. **Salve no projeto do cliente**: `<projeto>/criativos/<AAAA-MM-DD>-video-<tema>/` com a fonte do vídeo, `roteiro.md`, áudio, `creditos.txt` e `exports/`. Nunca solto na Área de Trabalho nem só no scratchpad.
+10. **Chaves e senhas** (ElevenLabs, Pexels etc.) vêm de arquivo local (`~/.config/...` ou `.env`). Nunca imprima, nunca coloque no código versionado.
+11. **Explique como para leigo.** O usuário pode não ser programador: diga o que fez e o que precisa dele em linguagem simples, com analogias do dia a dia.
 
 ## Fluxo de produção
 
@@ -59,6 +62,8 @@ Com `references/direcao-de-arte.md`: tokens da marca, fontes, estilo visual (uma
 
 ### 6. Voz e trilha
 Com `references/audio.md`: narração (voz real do cliente, voz clonada ou voz de IA com tags de emoção), alinhamento palavra a palavra para as legendas, trilha (biblioteca livre ou gerada) e efeitos sonoros em cada ação visível. Gere a voz **antes** de animar: os tempos da cena saem da voz.
+
+**Efeitos sonoros:** siga `references/efeitos-sonoros.md`. Monte uma **paleta sonora do nicho** com 3 a 5 variantes por tipo de ação (`scripts/sfx_kit.py`) e faça rodízio. Nunca use o mesmo arquivo em todos os cliques, cartões ou transições.
 
 ### 7. Animação
 Com `references/motores.md` e `references/motion.md`. Escolha:

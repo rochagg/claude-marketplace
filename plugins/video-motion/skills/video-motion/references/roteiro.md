@@ -19,6 +19,7 @@ Variações que funcionaram:
 - **"Você construiu um ___"** (cada dor vira uma "sala" com a solução; no fim tudo se junta na marca).
 - **Reconhecimento pelo som** (o som da dor: áudio de WhatsApp às 23h, telefone tocando, notificação).
 - **Escolha sem volta / escassez real** (algo que some, que acaba, que só vale até).
+- **VSL em tipografia cinética** (45 a 90 s, para a página): Imagina → Apresento → Inventário → É simples → Bônus → Contraste → Emoção → Checklist → CTA. Ver `vsl-tipografia-cinetica.md`.
 - **Conta do prejuízo** ("4 quadras × 3 h × R$ 70 = R$ 840 por dia parados"), com a conta montando na tela.
 
 ## Ganchos por nível de consciência
@@ -65,7 +66,10 @@ Quando o produto é a informação (guia, curso, método), mostre **o quê** e e
 
 | Tempo | Visual | Narração | Texto na tela | Som |
 |---|---|---|---|---|
-| 0–3 s | ... | "..." | ... | ... |
+| 0–3 s | ... | "..." | ... | ... (categoria + variante: `papel/deslize-2`, `clique/ui-3`) |
+
+## Paleta sonora (nicho: ...)
+Clique: ... · Cartão: ... · Transição: ... · Sucesso: ... · Logo: ... (3 a 5 variantes cada, ver `efeitos-sonoros.md`)
 
 ## Narração (texto final, uma fala por linha, com a emoção)
 1. [direto, sério] ...
